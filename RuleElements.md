@@ -30,6 +30,10 @@ List of possible selectors for your rule elements:
 * language
 * class_dc
 
+* fortitude
+* reflex
+* will
+
 * unarmed
 * simple_weapons
 * martial_weapons
