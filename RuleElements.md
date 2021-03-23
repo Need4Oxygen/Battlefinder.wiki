@@ -18,9 +18,6 @@
 * multiplier - multiplies by value
 
 
-***
-
-
 ## Selectors
 
 List of possible selectors for your rule elements:
