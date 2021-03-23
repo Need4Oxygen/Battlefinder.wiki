@@ -22,7 +22,29 @@
 
 List of possible selectors for your rule elements:
 
+* hitpoints
 * ac
+* doom
+* size
+* bulk
+* language
+* class_dc
+
+* unarmed
+* simple_weapons
+* martial_weapons
+* advanced_weapons
+
+* unarmored
+* light_armor
+* medium_armor
+* heavy_armor
+
+* speed_land
+* speed_burrow
+* speed_climb
+* speed_fly
+* speed_swim
 
 * skills - for choices, increases and free skill trainings
 * acrobatics
@@ -40,4 +62,6 @@ List of possible selectors for your rule elements:
 * society
 * stealth
 * survival
-thievery
+* thievery
+
+* lore
