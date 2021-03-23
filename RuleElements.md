@@ -25,22 +25,22 @@
 
 List of possible selectors for your rule elements:
 
-ac
+* ac
 
-skills - for choices, increases and free skill trainings
-acrobatics
-arcana
-athletics
-crafting
-deception
-diplomacy
-intimidation
-medicine
-nature
-occultism
-performance
-religion
-society
-stealth
-survival
+* skills - for choices, increases and free skill trainings
+* acrobatics
+* arcana
+* athletics
+* crafting
+* deception
+* diplomacy
+* intimidation
+* medicine
+* nature
+* occultism
+* performance
+* religion
+* society
+* stealth
+* survival
 thievery
