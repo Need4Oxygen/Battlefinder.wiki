@@ -21,7 +21,7 @@
 ## Selectors
 
 List of possible selectors for your rule elements:
-·
+
 * hitpoints
 * ac
 * doom
@@ -29,7 +29,8 @@ List of possible selectors for your rule elements:
 * bulk
 * language
 * class_dc
-·
+
+_
 * str
 * dex
 * con
@@ -37,28 +38,34 @@ List of possible selectors for your rule elements:
 * wis
 * cha
 
+_
 * fortitude
 * reflex
 * will
 
+_
 * weapon_specific
 
+_
 * unarmed
 * simple_weapons
 * martial_weapons
 * advanced_weapons
 
+_
 * unarmored
 * light_armor
 * medium_armor
 * heavy_armor
 
+_
 * speed_land
 * speed_burrow
 * speed_climb
 * speed_fly
 * speed_swim
 
+_
 * skills - for choices, increases and free skill trainings
 * acrobatics
 * arcana
@@ -76,5 +83,4 @@ List of possible selectors for your rule elements:
 * stealth
 * survival
 * thievery
-
 * lore
