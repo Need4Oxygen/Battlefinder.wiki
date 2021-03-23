@@ -6,14 +6,17 @@
 * free - multiple selection from multiple choices
 * choice - single selection from multiple choices
 
+_
 * increase - increase value one incremental step
 * decrease - decrease value one incremental step
 
+_
 * base - stablish a numeric value
 * bonus - adds to base
 * penalty - subtract from base
 * forgiven - subtract from penalty
 
+_
 * arithmetic - adds or subtract value
 * multiplier - multiplies by value
 
