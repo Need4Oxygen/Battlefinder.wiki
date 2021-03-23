@@ -21,7 +21,7 @@
 ## Selectors
 
 List of possible selectors for your rule elements:
-
+·
 * hitpoints
 * ac
 * doom
@@ -29,6 +29,13 @@ List of possible selectors for your rule elements:
 * bulk
 * language
 * class_dc
+·
+* str
+* dex
+* con
+* int
+* wis
+* cha
 
 * fortitude
 * reflex
