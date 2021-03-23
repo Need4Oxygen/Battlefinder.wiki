@@ -34,6 +34,8 @@ List of possible selectors for your rule elements:
 * reflex
 * will
 
+* weapon_specific
+
 * unarmed
 * simple_weapons
 * martial_weapons
